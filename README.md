@@ -1,2 +1,3 @@
-# to_do_app
-to do app with firebase(Auth) and local data base(Hive)
+# To Do App
+Flutter to-do app with Firebase Authentication and Hive.
+Add and delete tasks, saved on the device.
